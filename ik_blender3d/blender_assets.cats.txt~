@@ -1,0 +1,14 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+ede0ba36-f2df-43ad-968a-8c7df15882e1:Campus:Campus
+0d0fa04d-d552-4472-aa2f-5b544be5290b:Lampa:Lampa
+5d31cfa4-0c54-4ac9-930e-8d932293846a:Materials:Materials
+9702fbfa-57cb-4127-8efa-d4d0369e8ce2:Tarto:Tarto
+ba9deccf-cefa-4049-9a38-af2ee55936d8:Tree:Tree
+26473685-d43d-44e1-9c22-4e5c04260e4f:XODR:XODR

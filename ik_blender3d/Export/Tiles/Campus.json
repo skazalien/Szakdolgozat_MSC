@@ -1,0 +1,23 @@
+{
+  "maps": [
+      {
+        "name": "Campus",
+        "xodr": "./Campus.xodr",
+        "use_carla_materials": false,
+        "tiled": true,
+        "tile_size": 170,
+        "tiles": [ 
+        "./Campus_Tile_0_0.fbx",
+        "./Campus_Tile_0_1.fbx",
+        "./Campus_Tile_0_2.fbx",
+        "./Campus_Tile_1_0.fbx",
+        "./Campus_Tile_1_1.fbx",
+        "./Campus_Tile_1_2.fbx",
+        "./Campus_Tile_2_0.fbx",
+        "./Campus_Tile_2_1.fbx",
+        "./Campus_Tile_2_2.fbx"
+        ]
+      }
+  ],
+  "props": []
+}
