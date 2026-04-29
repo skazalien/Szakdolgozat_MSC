@@ -1,0 +1,14 @@
+episode_id,pass_type,corridor_id,corridor_kind,corr_len_m,n_frames,ep_perturbations,collision,skipped,skip_reason
+0,FWD,13,straight,26.7,0,0,0,1,short_path
+0,FWD,11,straight,58.2,0,0,0,1,short_path
+0,FWD,8,straight,71.9,138,1,0,0,
+1,FWD,11,straight,58.2,0,0,0,1,short_path
+1,FWD,2,curved,210.4,0,0,0,1,short_path
+1,FWD,0,curved,223.4,0,0,0,1,short_path
+1,FWD,2,curved,210.4,0,0,0,1,short_path
+1,FWD,13,straight,26.7,0,0,0,1,short_path
+1,FWD,0,curved,223.4,0,0,0,1,short_path
+1,FWD,13,straight,26.7,0,0,0,1,short_path
+1,FWD,4,straight,152.9,0,0,0,1,short_path
+1,FWD,0,curved,223.4,0,0,0,1,short_path
+1,FWD,11,straight,58.2,0,0,0,1,short_path
